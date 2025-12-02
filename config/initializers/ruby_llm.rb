@@ -11,7 +11,7 @@ require 'ruby_llm'
 RubyLLM.configure do |config|
   config.anthropic_api_key = Rails.application.credentials.dig(:anthropic, :api_key)
   config.openai_api_key = Rails.application.credentials.dig(:openai_api_key)
-  config.default_model = "claude-3-5-haiku-20241022"
+  config.default_model = "gpt-5-mini-2025-08-07"
   config.default_embedding_model = 'text-embedding-3-small'
   config.use_new_acts_as = true
 end
